@@ -1,3 +1,3 @@
-**Maintenance-Alerts-WP-Plugin**
+**Maintenance Alerts WordPress Plugin**
 - [About our plugin](https://github.com/Himashana/Maintenance-Alerts-WP-Plugin/wiki#maintenance-alerts-wp-plugin)
 - [Screenshots](https://github.com/Himashana/Maintenance-Alerts-WP-Plugin/wiki#screenshots)
