@@ -3,4 +3,4 @@
 - [Screenshots](https://github.com/Himashana/Maintenance-Alerts-WP-Plugin/wiki#screenshots)
 
 **Contribution**
-- [Introduction](https://github.com/Himashana/Maintenance-Alerts-WP-Plugin/wiki/Contribution/Introduction)
+- [Introduction](https://github.com/Himashana/Maintenance-Alerts-WP-Plugin/wiki/Introduction)
