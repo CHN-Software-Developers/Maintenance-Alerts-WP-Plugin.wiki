@@ -1,9 +1,9 @@
 # Maintenance-Alerts-WP-Plugin
 
-[![Auto-build-plugin](https://github.com/Himashana/Maintenance-Alerts-WP-Plugin/actions/workflows/Auto-build-plugin.yml/badge.svg)](https://github.com/Himashana/Maintenance-Alerts-WP-Plugin/actions/workflows/Auto-build-plugin.yml)
+<img src="https://github.com/Himashana/Maintenance-Alerts-WP-Plugin/blob/main/Documentation_assets/banner-1544x500.png?raw=true">
 
 ## Description
-This plugin shows the website maintenance scheduled information to the visitors on the top of the website. WordPress site administrator can create a top bar alert with the scheduled maintenance date and time and enable to show the alert on the top of the site.
+<p align="justify">This plugin shows the website maintenance scheduled information to the visitors on the top of the website. WordPress site administrator can create a top bar alert with the scheduled maintenance date and time and enable to show the alert on the top of the site.</P>
 
 ## Screenshots
 
