@@ -19,3 +19,11 @@
 ```text
     chnsd-plugin-uninstall
 ```
+
+<p align="justify">To build the plugin you can run the following command in your terminal or double click and run the 'chnsd-plugin-build.bat' batch script.</p>
+
+```text
+    chnsd-plugin-build
+```
+
+<p align="justify">This command build the plugin and save it to the bin folder.</p>
