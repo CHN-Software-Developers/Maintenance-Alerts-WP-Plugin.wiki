@@ -38,3 +38,9 @@ This plugin has a feature to generate a compatibility report with the theme used
 > <pre>theme-comp-info/[theme name]</pre>
 e.g.:
 theme-comp-info/Astra
+
+<hr>
+
+**Next**<br>
+
+> [Build and test](https://github.com/Himashana/Maintenance-Alerts-WP-Plugin/wiki/Build-and-test)
