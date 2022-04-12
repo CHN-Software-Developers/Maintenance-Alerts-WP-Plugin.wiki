@@ -8,4 +8,10 @@
 
 - If you **found any bugs** or you need to **suggest a new feature** you can propose them to us from [here](https://github.com/Himashana/Maintenance-Alerts-WP-Plugin/issues/new/choose).
 
-- You can open a pull request to merge your code modefications **(Added an new feature, bug fix or new theme data for the compatibility report)** to the main branch (Please go through the following instructions.).
+- You can open a pull request to merge your code modefications **(Bug fix or new theme data for the compatibility report)** to the main branch (Please go through the following instructions.).
+
+<hr>
+
+**Next**<br>
+
+> [Set up development environment](https://github.com/Himashana/Maintenance-Alerts-WP-Plugin/wiki/Set-up-development-environment)

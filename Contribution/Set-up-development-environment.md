@@ -38,9 +38,9 @@ First of all you need to setup some pre requisites in your device.
 Maintenance-Alerts-WP-Plugin/
 ├── [Plugin repository files]
 ├── wordpress/
-│   ├── wp-admin
-│   ├── wp-content
-|   ├── wp-includes
+│   ├── wp-admin/
+│   ├── wp-content/
+|   ├── wp-includes/
 │   ├── ...
 │   ├── ...
 ├── ...
@@ -48,3 +48,9 @@ Maintenance-Alerts-WP-Plugin/
 ```
 
 **Now you have successfully set up the development environment.**
+
+<hr>
+
+**Next**<br>
+
+> [Branches](https://github.com/Himashana/Maintenance-Alerts-WP-Plugin/wiki/Branches)
